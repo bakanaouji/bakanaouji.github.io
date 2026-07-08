@@ -2,6 +2,7 @@
 {{- $venue := .Params.venue | default "" -}}
 {{- $venueUrl := .Params.venue_url | default "" -}}
 {{- $award := .Params.award | default "" -}}
+{{- $presentation := .Params.presentation | default "" -}}
 {{- $type := .Params.type | default "" -}}
 {{- $year := .Params.year | default "" -}}
 {{- $authors := .Params.authors | default slice -}}
@@ -15,12 +16,13 @@
   {{- $projectShorts = $projectShorts | append $sh -}}
 {{- end -}}
 {{- $links := .Params.links | default slice -}}
-{{- $search := lower (print $p.Title " " (delimit $authors " ") " " $venue " " $year " " (delimit $projectNames " ") " " (delimit $projectShorts " ") " " $type) -}}
+{{- $search := lower (print $p.Title " " (delimit $authors " ") " " $venue " " $year " " (delimit $projectNames " ") " " (delimit $projectShorts " ") " " $type " " $presentation) -}}
 <article class="pub-card"
   data-project="{{ if $projects }}{{ index $projects 0 }}{{ end }}"
   data-search="{{ $search }}">
   <div class="pub-card__head">
     {{ with $venue }}{{ if $venueUrl }}<a class="pub-venue" href="{{ $venueUrl }}" target="_blank" rel="noopener">{{ . }}</a>{{ else }}<span class="pub-venue">{{ . }}</span>{{ end }}{{ end }}
+    {{ with $presentation }}<span class="pub-presentation">{{ . }}</span>{{ end }}
     {{ with $award }}<span class="pub-award">{{ . }}</span>{{ end }}
   </div>
   <h3 class="pub-title">
