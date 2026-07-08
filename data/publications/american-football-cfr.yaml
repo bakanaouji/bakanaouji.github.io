@@ -25,8 +25,9 @@ venues:
   - Atsushi Iwasaki
   - Kazunori Ohkawara
   abstract: ''
-  venue: AAAI 2022 Workshop on Reinforcement Learning in Games (Oral Presentation)
+  venue: AAAI 2022 Workshop on Reinforcement Learning in Games
   venue_short: AAAI
+  presentation: Oral
   year: 2022
   date: 2022-02-28
   type: Workshop
