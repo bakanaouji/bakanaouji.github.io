@@ -1,0 +1,22 @@
+# Research project: hexa-away-level-generation
+# venues[] lists every appearance (each kept in its own language).
+projects:
+- digital-game-ai
+venues:
+- lang: en
+  title: Puzzle Level Generation with Designer-Intended Gimmick Usage and Verified Solvability in Hexa Away
+  authors:
+  - Nozomu Karai
+  - Mitsuki Sakamoto
+  - Kenshi Abe
+  - Keisuke Niimi
+  - Koya Ihara
+  abstract: 'Commercial casual puzzle games require a continuous supply of diverse levels. However, it is challenging to manually design many levels that simultaneously ensure solvability, meaningful gimmick usage, and difficulty control. This paper proposes a level generation method for the commercial puzzle game “Hexa Away” based on Search-Based Procedural Content Generation. The proposed method consists of two key components: difficulty indicators and gimmick assets. We first design difficulty indicators using features obtained from the optimal solution search process and level structure. Based on an analysis of existing commercial levels, we select four indicators: the number of heuristic states, the number of search iterations, the number of gimmick usages, and the number of pieces. These indicators are used in the evaluation function to guide generated levels toward a target difficulty. We then introduce gimmick assets, which are placement units consisting of a gimmick and pieces arranged so that the gimmick must be used. Using these components, our method generates levels in three stages: gimmick-asset placement, connector-piece placement, and single-piece placement. This process enables the method to jointly handle gimmick-usage constraints, solvability constraints, and adjustment toward a target difficulty. In experiments, we generated levels under the same conditions as existing commercial levels and compared the proposed method with random generation and ablated variants. The results suggest that connector-piece placement effectively adjusts levels toward the target difficulty, while gimmick assets improve the subjective interestingness of generated levels.'
+  venue: CoG 2026
+  venue_short: CoG
+  year: 2026
+  date: 2026-09-01
+  type: Conference
+  links:
+  - name: Paper
+    url: https://doi.org/10.1109/CoG67430.2026.11778573

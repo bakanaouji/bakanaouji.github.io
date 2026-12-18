@@ -17,6 +17,8 @@ interests:
     theme: "language-model-alignment"
   - label: "Fairness in Allocation"
     theme: "fairness-recsys-allocation"
+  - label: "AI for Digital Games"
+    theme: "digital-game-ai"
 education:
   - degree: "Ph.D. in Engineering"
     place: "The University of Electro-Communications"

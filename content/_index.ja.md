@@ -16,6 +16,8 @@ interests:
     theme: "language-model-alignment"
   - label: "配分における公平性"
     theme: "fairness-recsys-allocation"
+  - label: "デジタルゲームAI"
+    theme: "digital-game-ai"
 education:
   - degree: "博士（工学）"
     place: "電気通信大学（情報理工学研究科 情報学専攻）"
