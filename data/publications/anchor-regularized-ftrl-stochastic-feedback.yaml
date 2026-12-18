@@ -1,0 +1,21 @@
+# Research project: anchor-regularized-ftrl-stochastic-feedback
+# venues[] lists every appearance (each kept in its own language).
+projects:
+- learning-dynamics-equilibrium-games
+venues:
+- lang: ja
+  title: Faster Last-Iterate Convergence for Zero-Sum Games with Stochastic Feedback via Anchor-Regularized Learning
+  authors:
+  - 阿部 拳之
+  - 蟻生 開人
+  - 坂本 充生
+  - 伊藤 伸志
+  - 土屋 平
+  - 岩崎 敦
+  abstract: ''
+  venue: 第29回情報論的学習理論ワークショップ (IBIS 2026)
+  venue_short: IBIS
+  venue_url: https://ibisml.org/ibis2026/
+  year: 2026
+  date: 2026-10-28
+  type: Domestic

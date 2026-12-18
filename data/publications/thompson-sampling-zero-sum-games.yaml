@@ -17,3 +17,16 @@ venues:
   links:
   - name: arXiv
     url: https://arxiv.org/abs/2610.18899
+- lang: ja
+  title: Thompson Sampling for Learning in Games
+  authors:
+  - 阿部 拳之
+  - 蟻生 開人
+  - Po-An Wang
+  abstract: ''
+  venue: 第29回情報論的学習理論ワークショップ (IBIS 2026)
+  venue_short: IBIS
+  venue_url: https://ibisml.org/ibis2026/
+  year: 2026
+  date: 2026-10-27
+  type: Domestic

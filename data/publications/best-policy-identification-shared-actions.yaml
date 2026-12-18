@@ -1,0 +1,18 @@
+# Research project: best-policy-identification-shared-actions
+# venues[] lists every appearance (each kept in its own language).
+projects:
+- reinforcement-learning-sequential-decision
+venues:
+- lang: ja
+  title: 共有行動のもとでの最適方策識別
+  authors:
+  - 暮石 航大
+  - 蟻生 開人
+  - 阿部 拳之
+  abstract: ''
+  venue: 第29回情報論的学習理論ワークショップ (IBIS 2026)
+  venue_short: IBIS
+  venue_url: https://ibisml.org/ibis2026/
+  year: 2026
+  date: 2026-10-27
+  type: Domestic

@@ -1,0 +1,18 @@
+# Research project: best-arm-identification-partial-observation
+# venues[] lists every appearance (each kept in its own language).
+projects:
+- bandits-online-learning
+venues:
+- lang: ja
+  title: 部分観測バンディットにおける最適腕識別
+  authors:
+  - 藤本 悠雅
+  - 蟻生 開人
+  - 阿部 拳之
+  abstract: ''
+  venue: 第29回情報論的学習理論ワークショップ (IBIS 2026)
+  venue_short: IBIS
+  venue_url: https://ibisml.org/ibis2026/
+  year: 2026
+  date: 2026-10-28
+  type: Domestic
