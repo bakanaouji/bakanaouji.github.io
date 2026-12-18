@@ -1,0 +1,23 @@
+# Research project: hexa-away-shortest-solution-search
+# venues[] lists every appearance (each kept in its own language).
+projects:
+- digital-game-ai
+venues:
+- lang: ja
+  title: ステージ分解に基づく『Hexa Away』の最短手数解探索アルゴリズム
+  authors:
+  - 坂本 充生
+  - 阿部 拳之
+  - 唐井 希
+  - 新美 渓介
+  - 伊原 滉也
+  abstract: ''
+  venue: 第40回人工知能学会全国大会 (JSAI 2026)
+  venue_short: JSAI
+  venue_url: https://www.ai-gakkai.or.jp/jsai2026/
+  year: 2026
+  date: 2026-06-11
+  type: Domestic
+  links:
+  - name: Paper
+    url: https://www.jstage.jst.go.jp/article/pjsai/JSAI2026/0/JSAI2026_4YinB53/_article/-char/ja/

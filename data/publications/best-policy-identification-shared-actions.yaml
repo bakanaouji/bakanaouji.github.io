@@ -1,7 +1,7 @@
 # Research project: best-policy-identification-shared-actions
 # venues[] lists every appearance (each kept in its own language).
 projects:
-- reinforcement-learning-sequential-decision
+- bandits-online-learning
 venues:
 - lang: ja
   title: 共有行動のもとでの最適方策識別
