@@ -1,0 +1,18 @@
+{{- $kind := .Get 0 -}}
+{{- with site.GetPage "/publications" -}}
+  {{- $papers := where .RegularPages "Params.type" $kind -}}
+  {{- with $papers.ByDate.Reverse -}}
+    <ol>
+      {{- range . }}
+        <li>
+          <a href="{{ .RelPermalink }}">{{ .Title }}</a><br>
+          {{- range $index, $author := .Params.authors -}}
+            {{- if $index }}, {{ end -}}
+            {{- if eq $author "Kenshi Abe" }}<strong>{{ $author }}</strong>{{ else }}{{ $author }}{{ end -}}
+          {{- end }}<br>
+          <em>{{ .Params.venue }}</em>{{ if eq $kind "Preprint" }}, {{ .Params.year }}{{ end }}{{ with .Params.presentation }} ({{ . }}){{ end }}
+        </li>
+      {{- end }}
+    </ol>
+  {{- end -}}
+{{- end -}}
