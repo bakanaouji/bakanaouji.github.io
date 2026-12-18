@@ -39,6 +39,13 @@ education:
 ## 発表
 
 {{< talk
+  title="多人数不完全情報ゲームAIのための数理最適化と機械学習"
+  slides="https://cedil.cesa.or.jp/cedil_sessions/view/3395.html"
+  venue="CEDEC 2026"
+  venueurl="https://cedec.cesa.or.jp/2026/timetable/detail/s698912371e49f/"
+  date="2026/7/24" >}}
+
+{{< talk
   title="不完全情報ゲームAIを支えるゲーム理論的技術の進展"
   slides="https://speakerdeck.com/bakanaouji/bu-wan-quan-qing-bao-gemuaiwozhi-erugemuli-lun-de-ji-shu-nojin-zhan"
   venue="第40回人工知能学会全国大会（JSAI 2026）"
