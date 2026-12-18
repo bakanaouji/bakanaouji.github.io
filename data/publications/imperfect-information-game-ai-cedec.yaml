@@ -1,0 +1,23 @@
+# Research project: imperfect-information-game-ai-cedec
+# venues[] lists every appearance (each kept in its own language).
+projects:
+- learning-dynamics-equilibrium-games
+- digital-game-ai
+venues:
+- lang: ja
+  title: 多人数不完全情報ゲームAIのための数理最適化と機械学習
+  authors:
+  - 阿部 拳之
+  - 坂本 充生
+  - 蟻生 開人
+  - 岩崎 敦
+  abstract: ''
+  venue: CEDEC 2026
+  venue_short: CEDEC
+  venue_url: https://cedec.cesa.or.jp/2026/timetable/detail/s698912371e49f/
+  year: 2026
+  date: 2026-07-24
+  type: Domestic
+  links:
+  - name: Slides
+    url: https://cedil.cesa.or.jp/cedil_sessions/view/3395.html
